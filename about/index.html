@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lê Thuỵ portfolio</title>
+<meta name="claude:search" content="One-page online CV and video portfolio for a short-form video creator in Tokyo. Seven vertical video tiles link out to TikTok, split into videos she shot and edited herself and videos she directed. Skills, education, languages and contact follow. Bold coral first screen with a portrait frame.">
+<meta name="description" content="I plan, direct, shoot and edit short-form videos. Content creator since 2021, based in Tokyo.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d1311);--ink:light-dark(#2a1512,#fbeae5);--soft:light-dark(#6d5550,#c9aea7);--line:light-dark(#ecdcd7,#43302b);--coral:light-dark(#f28472,#b84a3a);--on:light-dark(#2a1512,#fff);--plum:light-dark(#4a1830,#3b1226);--sun:#ffd166}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,6vw,80px) max(5vw,18px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p,dl,dd{margin:0}h2{font-size:clamp(28px,4.5vw,42px);line-height:1.1;font-weight:800}
+a{color:inherit}a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--coral);color:var(--on);padding-top:16px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 20px;font-weight:600}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}
+nav span{display:flex;gap:20px}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,5vw,72px);align-items:center;margin-top:clamp(16px,3vw,36px)}
+h1{font-size:clamp(36px,6.4vw,52px);line-height:1.05;font-weight:800}h1 small{display:block;font-size:.5em;font-weight:600;margin-top:10px}
+.say{font-size:clamp(19px,2.6vw,25px);line-height:1.35;margin:22px 0 26px;max-width:22ch}
+.facts{list-style:none;padding:0;margin:0;font-weight:600}.facts li{padding:9px 0;border-top:1.5px solid currentColor}.facts b{font-weight:800;font-size:1.5em;line-height:1}
+.photo{aspect-ratio:4/5;max-height:560px;width:100%;border-radius:20px;background:var(--plum);color:#fff;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;position:absolute;inset:0}
+@media(max-width:560px){.top{grid-template-columns:1fr}.photo{aspect-ratio:1}}
+</style>
+<header class="hero band"><div class="in">
+<nav><a href="https://www.tiktok.com/@thuyle2000" target="_blank" rel="noopener">@thuyle2000</a><span><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span></nav>
+<div class="top">
+<div>
+<h1>Le Dang Vu Thuy <small>Lê Thuỵ</small></h1>
+<p class="say">I plan, direct, shoot and edit short-form videos.</p>
+<ul class="facts"><li><b>2.6M</b> followers on TikTok</li><li>Content creator since 2021</li><li>Based in Tokyo</li></ul>
+</div>
+<div class="photo"><img src="photo.jpg" width="1120" height="1400" alt="Lê Thuỵ taking a photo with a camera on a city street"></div>
+</div>
+</div></header>
+
+<style>
+.own{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:end}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.v{aspect-ratio:9/16;border-radius:16px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;background:var(--c);color:var(--t);transition:transform .2s}
+.v:hover{transform:translateY(-5px)}
+.v svg{width:44px;height:44px}.v strong{display:block;font-size:clamp(19px,2.2vw,26px);line-height:1.12;font-weight:800}.v span{font-size:13px}
+.own .v strong{font-size:clamp(24px,3.6vw,38px)}
+.lead{margin-top:14px;max-width:56ch;color:var(--soft)}
+@media(max-width:560px){.own{grid-template-columns:1fr}}
+</style>
+<main id="work">
+<section class="band"><div class="in own">
+<div><h2>Shot &amp; edited by me</h2></div>
+<div class="pair" id="own"></div>
+</div></section>
+
+<style>
+.dir{background:var(--plum);color:#fff}.dir .lead{color:#f0d3dc}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:30px}
+@media(max-width:700px){.five{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding:6px 18px 12px;scroll-padding:18px}.five .v{flex:0 0 44%;scroll-snap-align:start}}
+</style>
+<section class="band dir"><div class="in">
+<h2>Directed by me</h2>
+<p class="lead">Concept, script, flow, color, music and footage selection by me. Filmed and edited by a cameraman under my direction.</p>
+<div class="five" id="dir"></div>
+</div></section>
+</main>
+
+<style>
+.cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px clamp(24px,4vw,56px)}
+.cv h2{font-size:24px;margin-bottom:14px}.cv ul{list-style:none;margin:0;padding:0}.cv li{padding:10px 0;border-top:1px solid var(--line)}.cv li b{display:block;font-weight:600}.cv li span{color:var(--soft)}
+</style>
+<section class="band" id="skills"><div class="in cv">
+<div><h2>Skills</h2><ul><li><b>Premiere Pro</b></li><li><b>After Effects</b></li><li><b>CapCut</b></li><li><b>Sony ZV-E1</b></li></ul></div>
+<div><h2>Languages</h2><ul><li><b>Vietnamese</b><span>Native</span></li><li><b>English</b><span>Everyday conversation</span></li><li><b>Japanese</b><span>JLPT N2, speaking in progress</span></li></ul></div>
+<div><h2>Education</h2><ul><li><b>Broadcasting Arts <span lang="ja">(放送芸術科)</span></b><span>Nihon Kogakuin, Kamata<br>1st year</span></li></ul></div>
+</div></section>
+
+<style>
+footer{background:var(--coral);color:var(--on)}
+.mail{display:inline-block;margin-top:12px;font-size:clamp(20px,5vw,42px);font-weight:800;line-height:1.2;text-underline-offset:.15em;text-decoration-thickness:2px}
+</style>
+<footer class="band" id="contact"><div class="in"><h2 style="font-size:20px">Contact</h2><a class="mail" href="mailto:contact@thuyle2000.com">contact@thuyle2000.com</a></div></footer>
+
+<script>
+{
+const base='https://www.tiktok.com/@thuyle2000/video/';
+// img: add a cover file name later; tile shows the colour until then
+const own=[['Closeup','7719112482651950343','#f28472','#2a1512'],['Vaseline','7712086950630542600','#ffd166','#2a1512']];
+const dir=[['Canon','7612613629703179538','#f28472','#2a1512'],['Dove','7616316640929795346','#fff','#4a1830'],['Sunsilk','7633061689117691143','#ffd166','#2a1512'],['CeraVe','7636047279014628626','#f7c3cf','#4a1830'],['Back home in Saigon','7624484865509002504','#8c2f4f','#fff']];
+const tile=([n,id,c,t])=>`<a class="v" style="--c:${c};--t:${t}" href="${base+id}" target="_blank" rel="noopener"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="currentColor"/><path d="M17 13.5v17l14-8.5z" fill="${c}"/></svg><div><strong>${n}</strong><span>Watch on TikTok</span></div></a>`;
+document.getElementById('own').innerHTML=own.map(tile).join('');
+document.getElementById('dir').innerHTML=dir.map(tile).join('');
+}
+</script>
+</body>
+</html>
