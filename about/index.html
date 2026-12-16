@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lê Thuỵ portfolio</title>
-<meta name="claude:search" content="One-page online CV and video portfolio for a short-form video creator in Tokyo. Seven vertical video tiles link out to TikTok, split into videos she shot and edited herself and videos she directed. Skills, education, languages and contact follow. Bold coral first screen with a portrait frame.">
+<meta name="claude:search" content="One-page online CV and video portfolio for a short-form video creator in Tokyo. Follower counts on four platforms, seven vertical video tiles that link to TikTok, a strip of portraits, then work history, education, skills, languages and contact. Bold coral first screen with a large portrait.">
 <meta name="description" content="I plan, direct, shoot and edit short-form videos. Content creator since 2021, based in Tokyo.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
 <style>
@@ -31,20 +31,34 @@ h1{font-size:clamp(36px,6.4vw,52px);line-height:1.05;font-weight:800}h1 small{di
 .say{font-size:clamp(19px,2.6vw,25px);line-height:1.35;margin:22px 0 26px;max-width:22ch}
 .facts{list-style:none;padding:0;margin:0;font-weight:600}.facts li{padding:9px 0;border-top:1.5px solid currentColor}.facts b{font-weight:800;font-size:1.5em;line-height:1}
 .photo{aspect-ratio:4/5;max-height:560px;width:100%;border-radius:20px;background:var(--plum);color:#fff;position:relative;overflow:hidden;display:grid;place-items:center;text-align:center}
-.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;position:absolute;inset:0}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;position:absolute;inset:0}
 @media(max-width:560px){.top{grid-template-columns:1fr}.photo{aspect-ratio:1}}
 </style>
 <header class="hero band"><div class="in">
-<nav><a href="https://www.tiktok.com/@thuyle2000" target="_blank" rel="noopener">@thuyle2000</a><span><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span></nav>
+<nav><a href="https://www.tiktok.com/@thuyle2000" target="_blank" rel="noopener">@thuyle2000</a><span><a href="#work">Videos</a><a href="#cv">CV</a><a href="#contact">Contact</a></span></nav>
 <div class="top">
 <div>
 <h1>Le Dang Vu Thuy <small>Lê Thuỵ</small></h1>
 <p class="say">I plan, direct, shoot and edit short-form videos.</p>
-<ul class="facts"><li><b>2.6M</b> followers on TikTok</li><li>Content creator since 2021</li><li>Based in Tokyo</li></ul>
+<ul class="facts"><li>Content creator since 2021</li><li>Broadcasting Arts student</li><li>Based in Tokyo</li></ul>
 </div>
-<div class="photo"><img src="photo.jpg" width="1120" height="1400" alt="Lê Thuỵ taking a photo with a camera on a city street"></div>
+<div class="photo"><img src="hero.jpg" width="1200" height="1500" alt="Lê Thuỵ smiling, holding a camera in a seaside park"></div>
 </div>
 </div></header>
+
+<style>
+.plat{background:var(--plum);color:#fff;padding-block:clamp(22px,3vw,36px)}
+.plat .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px clamp(14px,3vw,40px)}
+.plat a{text-decoration:none;display:block;padding:8px 0}.plat a:hover span{text-decoration:underline}
+.plat b{display:block;font-size:clamp(30px,5vw,50px);line-height:1.05;font-weight:800;color:var(--sun)}.plat span{font-weight:600}.plat small{display:block;font-size:13px;color:#f0d3dc;overflow-wrap:anywhere}
+@media(max-width:620px){.plat .in{grid-template-columns:1fr 1fr}}
+</style>
+<section class="band plat" aria-label="Followers by platform"><div class="in">
+<a href="https://www.tiktok.com/@thuyle2000" target="_blank" rel="noopener"><b>2.6M</b><span>TikTok</span><small>@thuyle2000</small></a>
+<a href="https://www.facebook.com/thuyle2k/" target="_blank" rel="noopener"><b>379K</b><span>Facebook</span><small>Lê Thụy</small></a>
+<a href="https://www.instagram.com/thuyle.2000/" target="_blank" rel="noopener"><b>240K</b><span>Instagram</span><small>@thuyle.2000</small></a>
+<a href="https://www.youtube.com/@thuyle.2000" target="_blank" rel="noopener"><b>112K</b><span>YouTube</span><small>@thuyle.2000</small></a>
+</div></section>
 
 <style>
 .own{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:end}
@@ -53,12 +67,13 @@ h1{font-size:clamp(36px,6.4vw,52px);line-height:1.05;font-weight:800}h1 small{di
 .v:hover{transform:translateY(-5px)}
 .v svg{width:44px;height:44px}.v strong{display:block;font-size:clamp(19px,2.2vw,26px);line-height:1.12;font-weight:800}.v span{font-size:13px}
 .own .v strong{font-size:clamp(24px,3.6vw,38px)}
+.vlog{display:block;margin-bottom:26px;font-size:14px;color:var(--soft)}.vlog img{display:block;width:100%;height:auto;border-radius:16px;margin-bottom:8px}
 .lead{margin-top:14px;max-width:56ch;color:var(--soft)}
 @media(max-width:560px){.own{grid-template-columns:1fr}}
 </style>
 <main id="work">
 <section class="band"><div class="in own">
-<div><h2>Shot &amp; edited by me</h2></div>
+<div><a class="vlog" href="https://www.youtube.com/watch?v=fsb8MnBOmrE" target="_blank" rel="noopener"><img src="mitake-camera.jpg" width="1200" height="674" alt="Lê Thuỵ filming herself with a camera, seen on a phone screen"><span>From my Mt. Mitake hiking vlog on YouTube</span></a><h2>Shot &amp; edited by me</h2></div>
 <div class="pair" id="own"></div>
 </div></section>
 
@@ -75,13 +90,45 @@ h1{font-size:clamp(36px,6.4vw,52px);line-height:1.05;font-weight:800}h1 small{di
 </main>
 
 <style>
+.pics{display:grid;grid-template-columns:1.78fr .8fr .8fr .8fr;gap:12px;padding:clamp(40px,6vw,80px) max(5vw,18px) 0}
+.pics img{width:100%;height:clamp(200px,27vw,400px);object-fit:cover;border-radius:16px;display:block}
+@media(max-width:700px){.pics{grid-template-columns:repeat(3,minmax(0,1fr))}.pics img{height:auto;aspect-ratio:4/5}.pics img:first-child{grid-column:1/-1;aspect-ratio:16/9}}
+</style>
+<div class="pics">
+<img src="mitake-forest.jpg" width="1200" height="674" loading="lazy" alt="Lê Thuỵ laughing in a sunlit forest on Mt. Mitake">
+<img src="laugh.jpg" width="900" height="1125" loading="lazy" alt="Lê Thuỵ laughing with a camera in her hand">
+<img src="smile.jpg" width="900" height="1125" loading="lazy" alt="Lê Thuỵ smiling in a white dress">
+<img src="calm.jpg" width="900" height="1125" loading="lazy" alt="Portrait of Lê Thuỵ in a white dress">
+</div>
+
+<style>
+.hist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px clamp(28px,5vw,72px)}
+.hist h2{margin-bottom:18px}.hist ol{list-style:none;margin:0;padding:0}
+.hist li{display:grid;grid-template-columns:10.4em minmax(0,1fr);gap:4px 14px;padding:14px 0;border-top:1px solid var(--line)}
+.hist time{font-size:14px;color:var(--soft);padding-top:2px}.hist b{display:block;font-weight:600}.hist p{color:var(--soft)}
+@media(max-width:480px){.hist li{grid-template-columns:1fr}}
+</style>
+<section class="band" id="cv" style="padding-bottom:0"><div class="in hist">
+<div><h2>Experience</h2><ol>
+<li><time>Jun 2021 – present</time><div><b>Content creator</b><p>Planning, shooting, editing, on-camera, branded videos</p></div></li>
+<li><time>Vietnam</time><div><b>Founder &amp; Director, LE THUY MEDIA CO., LIMITED</b><p>Leads the production team</p></div></li>
+<li><time>Nov 2026 – present</time><div><b>SENU-Z, Tokyo</b><p>Restaurant staff, part-time</p></div></li>
+<li><time>Dec 2024 – Jun 2025</time><div><b>Don Quijote</b><p>Tax-free counter, part-time</p></div></li>
+</ol></div>
+<div><h2>Education</h2><ol>
+<li><time>Apr 2026 – present</time><div><b>Nihon Kogakuin, Kamata</b><p>Broadcasting Arts <span lang="ja">(放送芸術科)</span>, graduating Mar 2028</p></div></li>
+<li><time>Oct 2024 – Mar 2026</time><div><b>Unitas Japanese Language School, Tokyo</b><p>JLPT N2 passed in Dec 2025</p></div></li>
+<li><time>Jun 2018</time><div><b>Nguyen Thuong Hien High School, Vietnam</b><p>Graduated</p></div></li>
+</ol></div>
+</div></section>
+
+<style>
 .cv{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:36px clamp(24px,4vw,56px)}
-.cv h2{font-size:24px;margin-bottom:14px}.cv ul{list-style:none;margin:0;padding:0}.cv li{padding:10px 0;border-top:1px solid var(--line)}.cv li b{display:block;font-weight:600}.cv li span{color:var(--soft)}
+.cv{grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}.two{display:grid;grid-template-columns:1fr 1fr;column-gap:20px}.cv h2{font-size:24px;margin-bottom:14px}.cv ul{list-style:none;margin:0;padding:0}.cv li{padding:10px 0;border-top:1px solid var(--line)}.cv li b{display:block;font-weight:600}.cv li span{color:var(--soft)}
 </style>
 <section class="band" id="skills"><div class="in cv">
-<div><h2>Skills</h2><ul><li><b>Premiere Pro</b></li><li><b>After Effects</b></li><li><b>CapCut</b></li><li><b>Sony ZV-E1</b></li></ul></div>
+<div><h2>Skills</h2><ul class="two"><li><b>Premiere Pro</b></li><li><b>After Effects</b></li><li><b>CapCut</b></li><li><b>Sony FX3</b></li></ul></div>
 <div><h2>Languages</h2><ul><li><b>Vietnamese</b><span>Native</span></li><li><b>English</b><span>Everyday conversation</span></li><li><b>Japanese</b><span>JLPT N2, speaking in progress</span></li></ul></div>
-<div><h2>Education</h2><ul><li><b>Broadcasting Arts <span lang="ja">(放送芸術科)</span></b><span>Nihon Kogakuin, Kamata<br>1st year</span></li></ul></div>
 </div></section>
 
 <style>
